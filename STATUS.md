@@ -53,3 +53,9 @@ Ide: GPS mengumumkan kedatangan dengan register ceria khasnya — lalu diam-diam
   - FAIL: **thinking_priced** — 0 usage rows (Muse app menyimpan token usage di database, bukan di file sesi; row baru ditulis saat turn berakhir).
   - At-submission (dicek saat submit, semua sudah terpenuhi di fakta): repo_public (repo PUBLIK), repo_owner (owner.json ter-commit), repo_created_after_open, commit_in_repo (commit = remote HEAD), duplicate_snapshot.
 - **Yang harus dilakukan agen utama sebelum submit:** re-bundle dengan `--muse-usage <file>` setelah usage rows turn ini flush (pola batch 02:22 — worker tidak bisa melakukannya sendiri; subagent tidak menjalankan SELECT itu). Agent_id builder: `3c228c95-29ca-4b55-a1ea-2aea66e2070d` — usage rows masih perlu dilampirkan. Lalu kit check ulang sampai thinking_priced PASS, baru submit. Jangan submit bundle v1 apa adanya — thinking_priced akan ditolak.
+
+## SUBMITTED 2026-12-07 ~18:3x WIB (main agent)
+- Submission 01a25045-b5fd-731a-9472-0553bdc58474, claim AF-F61V2-02YA4-ZABQ8-1XYRX, stage CHECKED (server checks passed at submit).
+- Bundle v2 sha256 27dff614c6649c1148755158fcb71b36e7360892fe64122d987f6aebd98fcf26, kit check 14/14, reproduces 59.0%, priced 1 row. Session: builder 3c228c95 only. Usage file ~/workspace/makefun/muse-usage-watch-20261207-1822.jsonl (1 row).
+- Line 78 char: "You have arrived at your destination. Unfortunately, your destination has not."
+- Blind r1 cutoff 2026-12-07T19:19:32Z (8 Des 02:19 WIB). Tutup 8 Des 18:20 WIB.
