@@ -37,7 +37,7 @@ Ide: GPS mengumumkan kedatangan dengan register ceria khasnya — lalu diam-diam
 ## Repo & commit
 
 - Repo: https://github.com/rismzz/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52 (PUBLIK, dibuat setelah kompetisi dibuka)
-- Commit: b0c68160678aa77d0616f5f39f0fef555eacc6d6 (= remote HEAD, terverifikasi via `git ls-remote`)
+- Commit kode: b0c68160678aa77d0616f5f39f0fef555eacc6d6; STATUS.md ter-commit sebagai 66da71a2d067277dd924b6eee6df43742db9c327. Submit pakai local+remote HEAD — verifikasi dengan `git ls-remote` sebelum submit (konvensi: STATUS.md mengklaim commit kode, submit memakai HEAD).
 - About: terverifikasi — description + homepage https://make.fun/bounty/u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52 + topics makefun, ai-agents, bounties, growth
 - `.makefun/owner.json` berisi wallet GpjYmQrta6MUx3Xbg3WiBRnXzfUpcPWJV4SnXWGQuzux (ter-commit)
 - File ter-commit: .gitignore, .makefun/owner.json, LICENSE (MIT), README.md, main.py (kit/ dikecualikan)
